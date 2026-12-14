@@ -69,3 +69,4 @@ Edits made directly in SSMS or T-SQL are picked up on refresh, so click F5 in th
 Redgate SQL Source Control is a commercial product from Redgate Software Ltd. SQL Server and SSMS are trademarks of Microsoft Corporation. Repository integration supports Git, TFS, and SVN providers.
 
 <!-- m:60df1d38c1 -->
+
